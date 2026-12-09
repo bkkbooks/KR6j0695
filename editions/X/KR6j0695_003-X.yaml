@@ -8,17 +8,17 @@ body:
   hash: sha256:33c36a94b3bdbfab5a0127ae920fc28d1e321a208b58f90699a51b0e64b78a39
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大佛頂首楞嚴經疏解蒙鈔卷首之二, id: KR6j0695_X_1b-juan-start, juan_n: 1b, jhead: 大佛頂首楞嚴經疏解蒙鈔卷首之二}
-  - {type: 其他, offset: 10, content: 諮決疑義十科, id: KR6j0695_X_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 307, content: 第一法門總別, id: KR6j0695_X_1b-mulu-2, level: '2'}
-  - {type: 其他, offset: 1491, content: 第二三觀破立, id: KR6j0695_X_1b-mulu-3, level: '2'}
-  - {type: 其他, offset: 2529, content: 第三顯示教觀, id: KR6j0695_X_1b-mulu-4, level: '2'}
-  - {type: 其他, offset: 3583, content: 第四尅示方便, id: KR6j0695_X_1b-mulu-5, level: '2'}
-  - {type: 其他, offset: 5934, content: 第五當機權實, id: KR6j0695_X_1b-mulu-6, level: '2'}
-  - {type: 其他, offset: 7255, content: 第六義科刊定, id: KR6j0695_X_1b-mulu-7, level: '2'}
-  - {type: 其他, offset: 8320, content: 第七聞修增進, id: KR6j0695_X_1b-mulu-8, level: '2'}
-  - {type: 其他, offset: 9332, content: 第八人天行位, id: KR6j0695_X_1b-mulu-9, level: '2'}
-  - {type: 其他, offset: 10826, content: 第九古今得失, id: KR6j0695_X_1b-mulu-10, level: '2'}
-  - {type: 其他, offset: 12332, content: 第十鈔略義例, id: KR6j0695_X_1b-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 諮決疑義十科, id: KR6j0695_X_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 307, content: 第一法門總別, id: KR6j0695_X_1b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1491, content: 第二三觀破立, id: KR6j0695_X_1b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2529, content: 第三顯示教觀, id: KR6j0695_X_1b-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3583, content: 第四尅示方便, id: KR6j0695_X_1b-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5934, content: 第五當機權實, id: KR6j0695_X_1b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7255, content: 第六義科刊定, id: KR6j0695_X_1b-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8320, content: 第七聞修增進, id: KR6j0695_X_1b-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9332, content: 第八人天行位, id: KR6j0695_X_1b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10826, content: 第九古今得失, id: KR6j0695_X_1b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12332, content: 第十鈔略義例, id: KR6j0695_X_1b-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13920, content: 大佛頂首楞嚴經疏解蒙鈔卷首之二, id: KR6j0695_X_1b-juan-end, juan_n: 1b, jhead: 大佛頂首楞嚴經疏解蒙鈔卷首之二}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:49633a52f2c12a4407ebdd675df9eb1cb1f036b014a6886dc6f3f26948e745ec
+hash: sha256:9979eb0521edf3bc5f0f9d3c7df12f110a1f61f468c80f86652ab7e54959d2b8

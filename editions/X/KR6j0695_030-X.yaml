@@ -8,28 +8,28 @@ body:
   hash: sha256:ee228acb91cd0d3a526c28d9dbb44586e6f47a00ae6393b8e1293e3189482e3d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大佛頂首楞嚴經疏解蒙鈔卷末五錄之一, id: KR6j0695_X_10d-juan-start, juan_n: 10d, jhead: 大佛頂首楞嚴經疏解蒙鈔卷末五錄之一}
-  - {type: 其他, offset: 10, content: 佛頂圖錄第一, id: KR6j0695_X_10d-mulu-1, level: '1'}
-  - {type: 序, offset: 16, content: 序, id: KR6j0695_X_10d-mulu-2, level: '2'}
-  - {type: 其他, offset: 316, content: 首楞持呪結壇十事表法之圖, id: KR6j0695_X_10d-mulu-3, level: '2'}
-  - {type: 其他, offset: 328, content: 楞嚴結壇十三種表法圖, id: KR6j0695_X_10d-mulu-4, level: '2'}
-  - {type: 其他, offset: 338, content: 大千世界萬億須彌之圖, id: KR6j0695_X_10d-mulu-5, level: '2'}
-  - {type: 其他, offset: 348, content: 大千三界圖, id: KR6j0695_X_10d-mulu-6, level: '2'}
-  - {type: 其他, offset: 353, content: 須彌山圖, id: KR6j0695_X_10d-mulu-7, level: '2'}
-  - {type: 其他, offset: 357, content: 忉利天宮之圖, id: KR6j0695_X_10d-mulu-8, level: '2'}
-  - {type: 其他, offset: 390, content: 二十五有圖, id: KR6j0695_X_10d-mulu-9, level: '2'}
-  - {type: 其他, offset: 395, content: 首楞五十七聖位圖, id: KR6j0695_X_10d-mulu-10, level: '2'}
-  - {type: 其他, offset: 403, content: 三科色心開合之圖, id: KR6j0695_X_10d-mulu-11, level: '2'}
-  - {type: 其他, offset: 411, content: 三界結惑之圖, id: KR6j0695_X_10d-mulu-12, level: '2'}
-  - {type: 其他, offset: 417, content: 見修九品斷惑圖, id: KR6j0695_X_10d-mulu-13, level: '2'}
-  - {type: 其他, offset: 424, content: 楞嚴十二顛倒圖, id: KR6j0695_X_10d-mulu-14, level: '2'}
-  - {type: 其他, offset: 431, content: 楞嚴六交報, id: KR6j0695_X_10d-mulu-15, level: '2'}
-  - {type: 其他, offset: 436, content: 楞嚴十習因, id: KR6j0695_X_10d-mulu-16, level: '2'}
-  - {type: 其他, offset: 441, content: 地獄總圖, id: KR6j0695_X_10d-mulu-17, level: '2'}
-  - {type: 其他, offset: 445, content: 首楞嚴五十種禪魔圖, id: KR6j0695_X_10d-mulu-18, level: '2'}
-  - {type: 其他, offset: 454, content: 約十乘妙觀消呪心十因圖, id: KR6j0695_X_10d-mulu-19, level: '2'}
-  - {type: 其他, offset: 465, content: 流變三疊圖, id: KR6j0695_X_10d-mulu-20, level: '2'}
-  - {type: 其他, offset: 470, content: 總會楞嚴十義之圖, id: KR6j0695_X_10d-mulu-21, level: '2'}
-  - {type: 其他, offset: 478, content: 雪浪恩公楞嚴科判略圖, id: KR6j0695_X_10d-mulu-22, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 佛頂圖錄第一, id: KR6j0695_X_10d-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16, content: 序, id: KR6j0695_X_10d-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 316, content: 首楞持呪結壇十事表法之圖, id: KR6j0695_X_10d-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 328, content: 楞嚴結壇十三種表法圖, id: KR6j0695_X_10d-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 338, content: 大千世界萬億須彌之圖, id: KR6j0695_X_10d-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 348, content: 大千三界圖, id: KR6j0695_X_10d-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 353, content: 須彌山圖, id: KR6j0695_X_10d-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 357, content: 忉利天宮之圖, id: KR6j0695_X_10d-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 390, content: 二十五有圖, id: KR6j0695_X_10d-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 395, content: 首楞五十七聖位圖, id: KR6j0695_X_10d-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 403, content: 三科色心開合之圖, id: KR6j0695_X_10d-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 411, content: 三界結惑之圖, id: KR6j0695_X_10d-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 417, content: 見修九品斷惑圖, id: KR6j0695_X_10d-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 424, content: 楞嚴十二顛倒圖, id: KR6j0695_X_10d-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 431, content: 楞嚴六交報, id: KR6j0695_X_10d-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 436, content: 楞嚴十習因, id: KR6j0695_X_10d-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 441, content: 地獄總圖, id: KR6j0695_X_10d-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 445, content: 首楞嚴五十種禪魔圖, id: KR6j0695_X_10d-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 454, content: 約十乘妙觀消呪心十因圖, id: KR6j0695_X_10d-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 465, content: 流變三疊圖, id: KR6j0695_X_10d-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 470, content: 總會楞嚴十義之圖, id: KR6j0695_X_10d-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 478, content: 雪浪恩公楞嚴科判略圖, id: KR6j0695_X_10d-mulu-22, level: '2', mulu_type: 其他}
 metadata:
   title: 楞嚴經疏解蒙鈔
   edition:
@@ -38,4 +38,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:4a3761bceba40765b94c1cad1119b3f20c0307ec20a1d59355f981ec9b724b67
+hash: sha256:2ed446cbb12617936e64a1dc3eef2f38d0f0201556c80d1293ad37def5314612

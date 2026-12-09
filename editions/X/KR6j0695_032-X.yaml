@@ -8,17 +8,17 @@ body:
   hash: sha256:cfbc24bde66051f3a5998c113a43e2204785dbd2f671daf95e09d6d96a375d76
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴經疏解蒙鈔卷末五錄卷三, id: KR6j0695_X_10f-juan-start, juan_n: 10f, jhead: 首楞嚴經疏解蒙鈔卷末五錄卷三}
-  - {type: 其他, offset: 10, content: 佛頂枝錄第三, id: KR6j0695_X_10f-mulu-1, level: '1'}
-  - {type: 序, offset: 16, content: 序, id: KR6j0695_X_10f-mulu-2, level: '2'}
-  - {type: 其他, offset: 91, content: 傳譯第一, id: KR6j0695_X_10f-mulu-3, level: '2'}
-  - {type: 其他, offset: 1711, content: 證本第二, id: KR6j0695_X_10f-mulu-4, level: '2'}
-  - {type: 其他, offset: 3582, content: 藏教第三, id: KR6j0695_X_10f-mulu-5, level: '2'}
-  - {type: 其他, offset: 6100, content: 弘法第四, id: KR6j0695_X_10f-mulu-6, level: '2'}
-  - {type: 其他, offset: 10193, content: 義解第五, id: KR6j0695_X_10f-mulu-7, level: '2'}
-  - {type: 其他, offset: 13294, content: 悟解第六(上), id: KR6j0695_X_10f-mulu-8, level: '2'}
-  - {type: 其他, offset: 14182, content: 悟解第六(中), id: KR6j0695_X_10f-mulu-9, level: '2'}
-  - {type: 其他, offset: 16545, content: 悟解第六(下), id: KR6j0695_X_10f-mulu-10, level: '2'}
-  - {type: 其他, offset: 21300, content: 隨喜第七, id: KR6j0695_X_10f-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 佛頂枝錄第三, id: KR6j0695_X_10f-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16, content: 序, id: KR6j0695_X_10f-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 91, content: 傳譯第一, id: KR6j0695_X_10f-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1711, content: 證本第二, id: KR6j0695_X_10f-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3582, content: 藏教第三, id: KR6j0695_X_10f-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6100, content: 弘法第四, id: KR6j0695_X_10f-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10193, content: 義解第五, id: KR6j0695_X_10f-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13294, content: 悟解第六(上), id: KR6j0695_X_10f-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14182, content: 悟解第六(中), id: KR6j0695_X_10f-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16545, content: 悟解第六(下), id: KR6j0695_X_10f-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 21300, content: 隨喜第七, id: KR6j0695_X_10f-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 24612, content: 首楞嚴經卷末五錄卷三, id: KR6j0695_X_10f-juan-end, juan_n: 10f, jhead: 首楞嚴經卷末五錄卷三}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:30c509d96714288bef356eab500e43b1a238a2aff960902be62df1796a5cf2d0
+hash: sha256:896dddfa5c3743fed55867643a2c4cb0c36ef1bef96d29d6a73008544ecabfa3

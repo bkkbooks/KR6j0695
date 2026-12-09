@@ -8,14 +8,14 @@ body:
   hash: sha256:743fee60507082e7514f905ccde89ded1176682ec3af2e8ac5dbce9f72dd3eb6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴經疏解蒙鈔卷末五錄卷五, id: KR6j0695_X_10h-juan-start, juan_n: 10h, jhead: 首楞嚴經疏解蒙鈔卷末五錄卷五}
-  - {type: 其他, offset: 10, content: 佛頂宗錄第五, id: KR6j0695_X_10h-mulu-1, level: '1'}
-  - {type: 序, offset: 16, content: 序, id: KR6j0695_X_10h-mulu-2, level: '2'}
-  - {type: 其他, offset: 88, content: 埀示宗旨, id: KR6j0695_X_10h-mulu-3, level: '2'}
-  - {type: 其他, offset: 88, content: 二土諸祖, id: KR6j0695_X_10h-mulu-4, level: '3'}
-  - {type: 其他, offset: 5877, content: 此土聖賢, id: KR6j0695_X_10h-mulu-5, level: '3'}
-  - {type: 其他, offset: 9563, content: 宗鏡引證, id: KR6j0695_X_10h-mulu-6, level: '3'}
-  - {type: 其他, offset: 10335, content: 此土諸祖法嗣, id: KR6j0695_X_10h-mulu-7, level: '3'}
-  - {type: 其他, offset: 15236, content: 五燈諸宗, id: KR6j0695_X_10h-mulu-8, level: '3'}
+  - {type: 'cbeta:mulu', offset: 10, content: 佛頂宗錄第五, id: KR6j0695_X_10h-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16, content: 序, id: KR6j0695_X_10h-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 88, content: 埀示宗旨, id: KR6j0695_X_10h-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 88, content: 二土諸祖, id: KR6j0695_X_10h-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5877, content: 此土聖賢, id: KR6j0695_X_10h-mulu-5, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9563, content: 宗鏡引證, id: KR6j0695_X_10h-mulu-6, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10335, content: 此土諸祖法嗣, id: KR6j0695_X_10h-mulu-7, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15236, content: 五燈諸宗, id: KR6j0695_X_10h-mulu-8, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 22562, content: 首楞嚴經卷末五錄卷五, id: KR6j0695_X_10h-juan-end, juan_n: 10h, jhead: 首楞嚴經卷末五錄卷五}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:2a3a760a5d9bb486ed2107dbbc02f2568f3712294d7552e9c9c5e81eb6bf379a
+hash: sha256:53c0ae55c5f734bf8e9e80e67bb3087df9b341f8279444d2122362af84f7414f

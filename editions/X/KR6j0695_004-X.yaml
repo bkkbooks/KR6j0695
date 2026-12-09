@@ -8,29 +8,29 @@ body:
   hash: sha256:af360180576f0e8238fc15f389e11697b241bbac744f6ee5e93e60f85e02ad97
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大佛頂首楞嚴經疏解蒙鈔卷第一之一, id: KR6j0695_X_1c-juan-start, juan_n: 1c, jhead: 大佛頂首楞嚴經疏解蒙鈔卷第一之一}
-  - {type: 其他, offset: 10, content: 十門懸敘, id: KR6j0695_X_1c-mulu-1, level: '1'}
-  - {type: 其他, offset: 210, content: 一教起因緣, id: KR6j0695_X_1c-mulu-2, level: '1'}
-  - {type: 其他, offset: 1619, content: 二藏乘分攝, id: KR6j0695_X_1c-mulu-3, level: '1'}
-  - {type: 其他, offset: 1960, content: 三教義分齊, id: KR6j0695_X_1c-mulu-4, level: '1'}
-  - {type: 其他, offset: 1975, content: 一約教詮法通局顯分齊, id: KR6j0695_X_1c-mulu-5, level: '2'}
-  - {type: 其他, offset: 2430, content: 二約法生起本末顯分齊, id: KR6j0695_X_1c-mulu-6, level: '2'}
-  - {type: 其他, offset: 3069, content: 四所被機宜, id: KR6j0695_X_1c-mulu-7, level: '1'}
-  - {type: 其他, offset: 3444, content: 五能詮體性, id: KR6j0695_X_1c-mulu-8, level: '1'}
-  - {type: 其他, offset: 3473, content: 一隨相門, id: KR6j0695_X_1c-mulu-9, level: '2'}
-  - {type: 其他, offset: 3688, content: 二唯識門, id: KR6j0695_X_1c-mulu-10, level: '2'}
-  - {type: 其他, offset: 3792, content: 三歸性門, id: KR6j0695_X_1c-mulu-11, level: '2'}
-  - {type: 其他, offset: 3842, content: 四無礙門, id: KR6j0695_X_1c-mulu-12, level: '2'}
-  - {type: 其他, offset: 4354, content: 六所詮宗趣, id: KR6j0695_X_1c-mulu-13, level: '1'}
-  - {type: 其他, offset: 5091, content: 七教迹前後, id: KR6j0695_X_1c-mulu-14, level: '1'}
-  - {type: 其他, offset: 5120, content: 今初約判時, id: KR6j0695_X_1c-mulu-15, level: '2'}
-  - {type: 其他, offset: 6797, content: 次約判教, id: KR6j0695_X_1c-mulu-16, level: '2'}
-  - {type: 其他, offset: 7794, content: 八傳譯時年, id: KR6j0695_X_1c-mulu-17, level: '1'}
-  - {type: 其他, offset: 7835, content: 一經本翻度之異, id: KR6j0695_X_1c-mulu-18, level: '2'}
-  - {type: 其他, offset: 8308, content: 二證譯先後之異, id: KR6j0695_X_1c-mulu-19, level: '2'}
-  - {type: 其他, offset: 8736, content: 三譯本進內之異, id: KR6j0695_X_1c-mulu-20, level: '2'}
-  - {type: 其他, offset: 9118, content: 四經本流布之異, id: KR6j0695_X_1c-mulu-21, level: '2'}
-  - {type: 其他, offset: 9459, content: 九通釋名題, id: KR6j0695_X_1c-mulu-22, level: '1'}
-  - {type: 其他, offset: 14032, content: 十別解文義, id: KR6j0695_X_1c-mulu-23, level: '1'}
+  - {type: 'cbeta:mulu', offset: 10, content: 十門懸敘, id: KR6j0695_X_1c-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 210, content: 一教起因緣, id: KR6j0695_X_1c-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1619, content: 二藏乘分攝, id: KR6j0695_X_1c-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1960, content: 三教義分齊, id: KR6j0695_X_1c-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1975, content: 一約教詮法通局顯分齊, id: KR6j0695_X_1c-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2430, content: 二約法生起本末顯分齊, id: KR6j0695_X_1c-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3069, content: 四所被機宜, id: KR6j0695_X_1c-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3444, content: 五能詮體性, id: KR6j0695_X_1c-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3473, content: 一隨相門, id: KR6j0695_X_1c-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3688, content: 二唯識門, id: KR6j0695_X_1c-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3792, content: 三歸性門, id: KR6j0695_X_1c-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3842, content: 四無礙門, id: KR6j0695_X_1c-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4354, content: 六所詮宗趣, id: KR6j0695_X_1c-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5091, content: 七教迹前後, id: KR6j0695_X_1c-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5120, content: 今初約判時, id: KR6j0695_X_1c-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6797, content: 次約判教, id: KR6j0695_X_1c-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7794, content: 八傳譯時年, id: KR6j0695_X_1c-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7835, content: 一經本翻度之異, id: KR6j0695_X_1c-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8308, content: 二證譯先後之異, id: KR6j0695_X_1c-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8736, content: 三譯本進內之異, id: KR6j0695_X_1c-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9118, content: 四經本流布之異, id: KR6j0695_X_1c-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9459, content: 九通釋名題, id: KR6j0695_X_1c-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14032, content: 十別解文義, id: KR6j0695_X_1c-mulu-23, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 32968, content: 大佛頂首楞嚴經疏解蒙鈔卷第一之一, id: KR6j0695_X_1c-juan-end, juan_n: 1c, jhead: 大佛頂首楞嚴經疏解蒙鈔卷第一之一}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -40,4 +40,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:68b97787e7dff059bece3474e4c58002161239cc1cc9f2863ca9f5fa7d2a2f60
+hash: sha256:cd9daef9b7c41766e97312224e0258914668aa51adf31ee50925453634fe1d9b

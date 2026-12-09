@@ -8,7 +8,7 @@ body:
   hash: sha256:1515defb48d381aa16248d495b7d6420ed0fc16a19f35f87651815264e9f18bd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴經疏解蒙鈔卷末五錄卷七, id: KR6j0695_X_10j-juan-start, juan_n: 10j, jhead: 首楞嚴經疏解蒙鈔卷末五錄卷七}
-  - {type: 其他, offset: 16, content: 二參會公案, id: KR6j0695_X_10j-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 16, content: 二參會公案, id: KR6j0695_X_10j-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10763, content: 首楞嚴經卷末五錄卷七, id: KR6j0695_X_10j-juan-end, juan_n: 10j, jhead: 首楞嚴經卷末五錄卷七}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:48986510757e0499fe2ef24dfed87e3d7b8fab29e4a2336beb213044c65bc4ac
+hash: sha256:ea05b1758bd7770e6099229e381e479f01ab843683ab770aec725486560cbe69

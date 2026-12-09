@@ -8,15 +8,15 @@ body:
   hash: sha256:29d1e4c65ae9451b2c613b9c3ec1032baed24303343f8094867b532664d2855c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴經疏解蒙鈔卷末五錄卷四, id: KR6j0695_X_10g-juan-start, juan_n: 10g, jhead: 首楞嚴經疏解蒙鈔卷末五錄卷四}
-  - {type: 其他, offset: 10, content: 佛頂通錄第四, id: KR6j0695_X_10g-mulu-1, level: '1'}
-  - {type: 序, offset: 16, content: 序, id: KR6j0695_X_10g-mulu-2, level: '2'}
-  - {type: 其他, offset: 71, content: 永明智覺禪師宗鏡錄, id: KR6j0695_X_10g-mulu-3, level: '2'}
-  - {type: 其他, offset: 4216, content: 洪覺範尊頂法論(七條), id: KR6j0695_X_10g-mulu-4, level: '2'}
-  - {type: 其他, offset: 7656, content: 王介甫楞嚴經解(四條), id: KR6j0695_X_10g-mulu-5, level: '2'}
-  - {type: 其他, offset: 8791, content: 張無盡海眼總要息諍論第六, id: KR6j0695_X_10g-mulu-6, level: '2'}
-  - {type: 其他, offset: 13988, content: 中峰和尚徵心辨見或問六條, id: KR6j0695_X_10g-mulu-7, level: '2'}
-  - {type: 其他, offset: 16267, content: 紫栢可大師楞嚴解七條, id: KR6j0695_X_10g-mulu-8, level: '2'}
-  - {type: 其他, offset: 19087, content: 先海印憨山和尚楞嚴懸鏡綱要, id: KR6j0695_X_10g-mulu-9, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 佛頂通錄第四, id: KR6j0695_X_10g-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16, content: 序, id: KR6j0695_X_10g-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 71, content: 永明智覺禪師宗鏡錄, id: KR6j0695_X_10g-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4216, content: 洪覺範尊頂法論(七條), id: KR6j0695_X_10g-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7656, content: 王介甫楞嚴經解(四條), id: KR6j0695_X_10g-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8791, content: 張無盡海眼總要息諍論第六, id: KR6j0695_X_10g-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13988, content: 中峰和尚徵心辨見或問六條, id: KR6j0695_X_10g-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16267, content: 紫栢可大師楞嚴解七條, id: KR6j0695_X_10g-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 19087, content: 先海印憨山和尚楞嚴懸鏡綱要, id: KR6j0695_X_10g-mulu-9, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 24070, content: 首楞嚴經卷末五錄第四, id: KR6j0695_X_10g-juan-end, juan_n: 10g, jhead: 首楞嚴經卷末五錄第四}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:dc5a28c50ad571f05e41f138a03a3c4e02723af1cd8f7a8184db7a2236b4892c
+hash: sha256:945e303ff545b2a99ebec2c3bb12b2b4a2367a49ccce895980d4318719332858

@@ -8,10 +8,10 @@ body:
   hash: sha256:d1a15c95a9c649aca82a0fd82c86f91074d138468022751fd20e7d57eff9cb30
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴經疏解蒙鈔卷末五錄卷八, id: KR6j0695_X_10k-juan-start, juan_n: 10k, jhead: 首楞嚴經疏解蒙鈔卷末五錄卷八}
-  - {type: 其他, offset: 16, content: 三舉拈偈頌, id: KR6j0695_X_10k-mulu-1, level: '2'}
-  - {type: 其他, offset: 63, content: 總明宗本, id: KR6j0695_X_10k-mulu-2, level: '3'}
-  - {type: 其他, offset: 2746, content: 別拈語句, id: KR6j0695_X_10k-mulu-3, level: '3'}
-  - {type: 其他, offset: 7166, content: 通明經義, id: KR6j0695_X_10k-mulu-4, level: '3'}
+  - {type: 'cbeta:mulu', offset: 16, content: 三舉拈偈頌, id: KR6j0695_X_10k-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 63, content: 總明宗本, id: KR6j0695_X_10k-mulu-2, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2746, content: 別拈語句, id: KR6j0695_X_10k-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7166, content: 通明經義, id: KR6j0695_X_10k-mulu-4, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11314, content: 首楞嚴經卷末五錄卷八終, id: KR6j0695_X_10k-juan-end, juan_n: 10k, jhead: 首楞嚴經卷末五錄卷八終}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:badf564c68027d0e3dbd5f5e4f3f67c16ec856a914ba1808443229cc82e5d6b8
+hash: sha256:de251361082a8705870c5cb767540ef3ef77bc22527ef4e1535b56a68f5cadfe

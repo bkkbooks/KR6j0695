@@ -8,12 +8,12 @@ body:
   hash: sha256:6bca898300be9615626dd743b53ea543998a567be0d104d630991393fff9824b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大佛頂首楞嚴經疏解蒙鈔卷首之一, id: KR6j0695_X_1a-juan-start, juan_n: 1a, jhead: 大佛頂首楞嚴經疏解蒙鈔卷首之一}
-  - {type: 其他, offset: 10, content: 古今疏解品目, id: KR6j0695_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 16, content: 唐, id: KR6j0695_X_1a-mulu-2, level: '2'}
-  - {type: 其他, offset: 550, content: 五代吳越, id: KR6j0695_X_1a-mulu-3, level: '2'}
-  - {type: 其他, offset: 718, content: 宋, id: KR6j0695_X_1a-mulu-4, level: '2'}
-  - {type: 其他, offset: 2881, content: 勝國蒙古, id: KR6j0695_X_1a-mulu-5, level: '2'}
-  - {type: 其他, offset: 3352, content: 皇朝, id: KR6j0695_X_1a-mulu-6, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 古今疏解品目, id: KR6j0695_X_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16, content: 唐, id: KR6j0695_X_1a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 550, content: 五代吳越, id: KR6j0695_X_1a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 718, content: 宋, id: KR6j0695_X_1a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2881, content: 勝國蒙古, id: KR6j0695_X_1a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3352, content: 皇朝, id: KR6j0695_X_1a-mulu-6, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6568, content: 大佛頂首楞嚴經卷首之一, id: KR6j0695_X_1a-juan-end, juan_n: 1a, jhead: 大佛頂首楞嚴經卷首之一}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:4fe0805e1d9eb8f6870a4eec27148728a1ef398cce9fb3e8ca659daa291f2fcd
+hash: sha256:924298e5b7301277fbacdad0e1e4b943cc859da49bcb99f3b59e9e8018094aa8

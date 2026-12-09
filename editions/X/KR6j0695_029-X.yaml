@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大佛頂首楞嚴經疏解蒙鈔卷第十之三, id: KR6j0695_X_10c-juan-start, juan_n: 10c, jhead: 大佛頂首楞嚴經疏解蒙鈔卷第十之三}
   - {type: 'cbeta:juan-end', offset: 12102, content: 大佛頂首楞嚴經疏解蒙鈔卷第十之三終, id: KR6j0695_X_10c-juan-end, juan_n: 10c, jhead: 大佛頂首楞嚴經疏解蒙鈔卷第十之三終}
-  - {type: 其他, offset: 12102, content: 佛頂五錄總目, id: KR6j0695_X_10c-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 12102, content: 佛頂五錄總目, id: KR6j0695_X_10c-mulu-1, level: '1', mulu_type: 其他}
 metadata:
   title: 楞嚴經疏解蒙鈔
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:86d59139280cc21ee0cbb2af63e50ffc8c4e0c00358540cd8af3fd9f8aaf957b
+hash: sha256:a47c848ac555a8896f8d56efbd39a5981aba829278fead79dafa6430bb1c58c0

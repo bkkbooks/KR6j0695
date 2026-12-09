@@ -8,29 +8,29 @@ body:
   hash: sha256:bb3385b56cd730c24fe2d2a652864546c2fc431c06f4e35b03aff4b5b67b219f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 首楞嚴經疏解蒙鈔卷末五錄卷二, id: KR6j0695_X_10e-juan-start, juan_n: 10e, jhead: 首楞嚴經疏解蒙鈔卷末五錄卷二}
-  - {type: 其他, offset: 10, content: 佛頂序錄第二, id: KR6j0695_X_10e-mulu-1, level: '1'}
-  - {type: 序, offset: 16, content: 序, id: KR6j0695_X_10e-mulu-2, level: '2'}
-  - {type: 序, offset: 71, content: 首楞嚴經長水疏義序, id: KR6j0695_X_10e-mulu-3, level: '2'}
-  - {type: 其他, offset: 771, content: 重修長水疏主楞嚴大師塔亭記, id: KR6j0695_X_10e-mulu-4, level: '2'}
-  - {type: 序, offset: 1435, content: 首楞嚴經泐潭標指要義序, id: KR6j0695_X_10e-mulu-5, level: '2'}
-  - {type: 序, offset: 1695, content: 首楞嚴經吳興集解序, id: KR6j0695_X_10e-mulu-6, level: '2'}
-  - {type: 序, offset: 2490, content: 首楞嚴經義海序, id: KR6j0695_X_10e-mulu-7, level: '2'}
-  - {type: 序, offset: 2902, content: 後序, id: KR6j0695_X_10e-mulu-8, level: '2'}
-  - {type: 序, offset: 3280, content: 義海緣起序, id: KR6j0695_X_10e-mulu-9, level: '2'}
-  - {type: 序, offset: 3908, content: 寂音尊者洪覺範尊頂法論自序, id: KR6j0695_X_10e-mulu-10, level: '2'}
-  - {type: 序, offset: 4547, content: 後序, id: KR6j0695_X_10e-mulu-11, level: '2'}
-  - {type: 其他, offset: 5071, content: 重開尊頂法論䟦語, id: KR6j0695_X_10e-mulu-12, level: '2'}
-  - {type: 序, offset: 5599, content: 首楞嚴經合論序, id: KR6j0695_X_10e-mulu-13, level: '2'}
-  - {type: 序, offset: 5867, content: 首楞嚴經溫陵要解序, id: KR6j0695_X_10e-mulu-14, level: '2'}
-  - {type: 其他, offset: 6293, content: 首楞嚴經溫陵要解跋, id: KR6j0695_X_10e-mulu-15, level: '2'}
-  - {type: 其他, offset: 6496, content: 中峰和尚徵心辯見見或問引語, id: KR6j0695_X_10e-mulu-16, level: '2'}
-  - {type: 序, offset: 6823, content: 首楞嚴經會解序, id: KR6j0695_X_10e-mulu-17, level: '2'}
-  - {type: 其他, offset: 7986, content: 首楞嚴經會解勸持敘, id: KR6j0695_X_10e-mulu-18, level: '2'}
-  - {type: 其他, offset: 8499, content: 琦楚石書楞嚴經, id: KR6j0695_X_10e-mulu-19, level: '2'}
-  - {type: 其他, offset: 8742, content: 宋濂䟦戒環師首楞嚴經解後, id: KR6j0695_X_10e-mulu-20, level: '2'}
-  - {type: 其他, offset: 9084, content: 首楞嚴經通議自敘, id: KR6j0695_X_10e-mulu-21, level: '2'}
-  - {type: 序, offset: 10052, content: 首楞嚴經白文序, id: KR6j0695_X_10e-mulu-22, level: '2'}
-  - {type: 序, offset: 10476, content: 楞嚴纂註序, id: KR6j0695_X_10e-mulu-23, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 佛頂序錄第二, id: KR6j0695_X_10e-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16, content: 序, id: KR6j0695_X_10e-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 71, content: 首楞嚴經長水疏義序, id: KR6j0695_X_10e-mulu-3, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 771, content: 重修長水疏主楞嚴大師塔亭記, id: KR6j0695_X_10e-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1435, content: 首楞嚴經泐潭標指要義序, id: KR6j0695_X_10e-mulu-5, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 1695, content: 首楞嚴經吳興集解序, id: KR6j0695_X_10e-mulu-6, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2490, content: 首楞嚴經義海序, id: KR6j0695_X_10e-mulu-7, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 2902, content: 後序, id: KR6j0695_X_10e-mulu-8, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3280, content: 義海緣起序, id: KR6j0695_X_10e-mulu-9, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 3908, content: 寂音尊者洪覺範尊頂法論自序, id: KR6j0695_X_10e-mulu-10, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 4547, content: 後序, id: KR6j0695_X_10e-mulu-11, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5071, content: 重開尊頂法論䟦語, id: KR6j0695_X_10e-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5599, content: 首楞嚴經合論序, id: KR6j0695_X_10e-mulu-13, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 5867, content: 首楞嚴經溫陵要解序, id: KR6j0695_X_10e-mulu-14, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 6293, content: 首楞嚴經溫陵要解跋, id: KR6j0695_X_10e-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6496, content: 中峰和尚徵心辯見見或問引語, id: KR6j0695_X_10e-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6823, content: 首楞嚴經會解序, id: KR6j0695_X_10e-mulu-17, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 7986, content: 首楞嚴經會解勸持敘, id: KR6j0695_X_10e-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8499, content: 琦楚石書楞嚴經, id: KR6j0695_X_10e-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8742, content: 宋濂䟦戒環師首楞嚴經解後, id: KR6j0695_X_10e-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9084, content: 首楞嚴經通議自敘, id: KR6j0695_X_10e-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10052, content: 首楞嚴經白文序, id: KR6j0695_X_10e-mulu-22, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 10476, content: 楞嚴纂註序, id: KR6j0695_X_10e-mulu-23, level: '2', mulu_type: 序}
   - {type: 'cbeta:juan-end', offset: 10942, content: 首楞嚴經卷末五錄卷二, id: KR6j0695_X_10e-juan-end, juan_n: 10e, jhead: 首楞嚴經卷末五錄卷二}
 metadata:
   title: 楞嚴經疏解蒙鈔
@@ -40,4 +40,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X13/X13n0287.xml
     old_id: X13n0287
-hash: sha256:1d2c6d22c9b98f9af59351cbceb201254f20e5b8e573b9de5f477d3fd341d235
+hash: sha256:498efc3fb1d992c732abc9ece8c5fe30067b430ca01288af6c089d7d772d24c4
